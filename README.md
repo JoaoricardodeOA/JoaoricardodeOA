@@ -11,7 +11,7 @@ Profissional de **Produto** com formação técnica em **desenvolvimento de soft
 - 🤝 **Aberto a** oportunidades e conexões em produto e games
 
 <p>
-  <img src="https://img.shields.io/badge/68-repositórios_públicos-2b3137?style=flat-square&logo=github" alt="68 repositórios públicos">
+  <img src="https://img.shields.io/badge/55-projetos_públicos-2b3137?style=flat-square&logo=github" alt="55 projetos públicos">
   <img src="https://img.shields.io/badge/8-jogos-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white" alt="8 jogos">
   <img src="https://img.shields.io/badge/1-jogo_publicado_e_monetizado-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="1 jogo publicado e monetizado">
   <img src="https://img.shields.io/badge/6-projetos_de_IA-3776AB?style=flat-square&logo=python&logoColor=white" alt="6 projetos de IA">
@@ -119,10 +119,6 @@ Profissional de **Produto** com formação técnica em **desenvolvimento de soft
 ---
 
 ## 📊 GitHub em números
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JoaoricardodeOA&theme=github_dark" alt="Resumo do perfil e contribuições" width="100%">
-</p>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JoaoricardodeOA&theme=github_dark" alt="Linguagens por repositório" height="170">
