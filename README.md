@@ -1,14 +1,14 @@
 # João Ricardo de Oliveira Agostinho
 
-**Produto · Games · Tecnologia** | Recife-PE, Brasil
+**Produto · Tecnologia · Games** | Recife-PE, Brasil
 
-Profissional de **Produto** com formação técnica em **desenvolvimento de software**. Atuo na ponte entre negócio, usuário e tecnologia e hoje direciono minha carreira para a **indústria de games**, com projetos autorais publicados e em desenvolvimento.
+Profissional de **Produto** com formação técnica em **desenvolvimento de software**. Atuo na ponte entre negócio, usuário e tecnologia. Fora do trabalho, mantenho a mão no código desenvolvendo **jogos autorais**, um hobby que levo a sério: do protótipo à publicação.
 
-- 🎮 **Games:** concepção, design e desenvolvimento de jogos independentes em Godot, Unity e MonoGame, do protótipo à publicação no itch.io
 - 🧭 **Produto:** descoberta, priorização, validação com usuários e lançamento iterativo
 - 💻 **Base técnica:** experiência prática com Java, TypeScript, Python, C# e GDScript, o que facilita a colaboração com times de engenharia
+- 🎮 **Games (hobby):** concepção, design e desenvolvimento de jogos independentes em Godot, Unity e MonoGame, com um título publicado no itch.io
 - 🤖 **IA aplicada:** visão computacional e machine learning com Python e YOLO
-- 🤝 **Aberto a** oportunidades e conexões em produto e games
+- 🤝 **Aberto a** conexões em produto, tecnologia e games
 
 <p>
   <img src="https://img.shields.io/badge/55-projetos_públicos-2b3137?style=flat-square&logo=github" alt="55 projetos públicos">
