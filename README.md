@@ -1,12 +1,14 @@
-# Oi, eu sou o João Ricardo 👋
+# João Ricardo de Oliveira Agostinho
 
-Sou de **produto**, de **Recife-PE**, e apaixonado por programar. Comecei como desenvolvedor e hoje estou na área dos **games**, criando jogos sobre as histórias e lendas da minha cidade.
+**Produto · Games · Tecnologia** | Recife-PE, Brasil
 
-- 🎮 Fazendo jogos independentes em **Godot** que se passam no Recife
-- 🧭 Olhar de produto: entender quem joga, testar cedo e lançar
-- 💻 Programo por gosto: Java, TypeScript, Python, C# e GDScript
-- 🤖 Curioso por **visão computacional** e machine learning
-- 🤝 Aberto a conversar sobre games, produto e projetos independentes
+Profissional de **Produto** com formação técnica em **desenvolvimento de software**. Atuo na ponte entre negócio, usuário e tecnologia e hoje direciono minha carreira para a **indústria de games**, com projetos autorais publicados e em desenvolvimento.
+
+- 🎮 **Games:** concepção, design e desenvolvimento de jogos independentes em Godot, do protótipo à publicação no itch.io
+- 🧭 **Produto:** descoberta, priorização, validação com usuários e lançamento iterativo
+- 💻 **Base técnica:** experiência prática com Java, TypeScript, Python, C# e GDScript, o que facilita a colaboração com times de engenharia
+- 🤖 **Interesses:** visão computacional, machine learning e narrativas regionais em jogos
+- 🤝 **Aberto a** oportunidades e conexões em produto e games
 
 ## 🎮 Jogos sobre o Recife
 
