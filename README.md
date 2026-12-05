@@ -34,7 +34,7 @@ Profissional de **Produto** com formação técnica em **desenvolvimento de soft
     </td>
     <td width="50%" valign="top">
       <a href="https://play.unity.com/en/games/fc06de38-d5d7-4e85-a020-0c96b26db2ca/rec-game"><img src="assets/rec_game.png" alt="Rec Game: plataforma 2D em pixel art"></a>
-      <h3><a href="https://github.com/JoaoricardodeOA/rec_game/tree/master">Rec Game</a></h3>
+      <h3><a href="https://github.com/JoaoricardodeOA/rec_game">Rec Game</a></h3>
       Plataforma 2D em pixel art inspirado nos mitos e lendas do Recife. Quatro fases, mapa da cidade que libera os níveis e diálogos com personagens do folclore.<br><br>
       <b>Jogável no navegador</b> · do planejamento aos testes automatizados (Play Mode e ponta a ponta)<br><br>
       <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity">
