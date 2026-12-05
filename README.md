@@ -12,7 +12,7 @@ Profissional de **Produto** com formação técnica em **desenvolvimento de soft
 
 <p>
   <img src="https://img.shields.io/badge/55-projetos_públicos-2b3137?style=flat-square&logo=github" alt="55 projetos públicos">
-  <img src="https://img.shields.io/badge/8-jogos-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white" alt="8 jogos">
+  <img src="https://img.shields.io/badge/9-jogos-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white" alt="9 jogos">
   <img src="https://img.shields.io/badge/1-jogo_publicado_e_monetizado-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="1 jogo publicado e monetizado">
   <img src="https://img.shields.io/badge/6-projetos_de_IA-3776AB?style=flat-square&logo=python&logoColor=white" alt="6 projetos de IA">
 </p>
@@ -33,18 +33,20 @@ Profissional de **Produto** com formação técnica em **desenvolvimento de soft
       <a href="https://joaoricardodeoa.itch.io/perna"><img src="https://img.shields.io/badge/▶_Jogar-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white" alt="Jogar"></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://joaoricardodeoa.itch.io/perna"><img src="assets/perna_personagens.png" alt="Personagens do PERNA"></a>
-      <h3><a href="https://github.com/JoaoricardodeOA/chove_no_recife">Chove no Recife</a></h3>
-      Jogo de decisões: chegar em casa durante uma chuva forte, cuidando da bateria, do dinheiro e da paciência.<br><br>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-      <img src="https://img.shields.io/badge/HTML_e_CSS-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML e CSS">
-      <a href="https://joaoricardodeoa.github.io/chove_no_recife/"><img src="https://img.shields.io/badge/▶_Jogar-2ea44f?style=flat-square" alt="Jogar"></a>
+      <a href="https://play.unity.com/en/games/fc06de38-d5d7-4e85-a020-0c96b26db2ca/rec-game"><img src="assets/rec_game.png" alt="Rec Game: plataforma 2D em pixel art"></a>
+      <h3><a href="https://github.com/JoaoricardodeOA/rec_game/tree/master">Rec Game</a></h3>
+      Plataforma 2D em pixel art inspirado nos mitos e lendas do Recife. Quatro fases, mapa da cidade que libera os níveis e diálogos com personagens do folclore.<br><br>
+      <b>Jogável no navegador</b> · do planejamento aos testes automatizados (Play Mode e ponta a ponta)<br><br>
+      <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity">
+      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
+      <a href="https://play.unity.com/en/games/fc06de38-d5d7-4e85-a020-0c96b26db2ca/rec-game"><img src="https://img.shields.io/badge/▶_Jogar-2ea44f?style=flat-square&logo=unity&logoColor=white" alt="Jogar"></a>
     </td>
   </tr>
 </table>
 
 | Jogo | O que é | Tecnologia |
 | --- | --- | --- |
+| [Chove no Recife](https://github.com/JoaoricardodeOA/chove_no_recife) · [▶](https://joaoricardodeoa.github.io/chove_no_recife/) | Jogo de decisões: chegar em casa durante uma chuva forte, cuidando da bateria, do dinheiro e da paciência | JavaScript |
 | [TopDownShooter](https://github.com/JoaoricardodeOA/Game-Engine) | Shooter de visão de cima contra zumbis | C# · MonoGame |
 | [UnityGameProject](https://github.com/JoaoricardodeOA/UnityGameProject) | Voo infinito com dificuldade progressiva e cenários que mudam | Unity · C# |
 | [PongGame](https://github.com/JoaoricardodeOA/PongGame) | Releitura do Pong com mecânicas diferentes | C# |
@@ -56,6 +58,7 @@ Profissional de **Produto** com formação técnica em **desenvolvimento de soft
   <summary><b>🎨 Ver a arte do PERNA</b></summary>
   <br>
   <img src="assets/perna_casario.png" alt="Casario do Recife em pixel art: gráfica, Igreja de São Pedro dos Clérigos, casarão, Bodega do Biu, Basílica do Carmo e o Diario de Pernambuco" width="100%">
+  <p align="center"><img src="assets/perna_personagens.png" alt="Personagens do PERNA: Tonho, a mãe, o menino, o velho do saco, a Galega de Santo Amaro e a Perna Cabeluda" width="480"></p>
   <table>
     <tr>
       <td width="33%"><img src="assets/perna_capa.png" alt="Capa do PERNA"></td>
